@@ -1,4 +1,4 @@
-# 🥫 Barcode Health Scanner
+#  Barcode Health Scanner
 
 A desktop app that scans food barcodes with your computer's webcam and instantly shows what the product is and how healthy it is: Nutri-Score, processing level, nutrition traffic lights, allergens, additives, and ingredients.
 
